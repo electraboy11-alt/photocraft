@@ -540,6 +540,7 @@ pub static CATALOG: &[(&[&str], &str, Option<&str>, &str)] = &[
     (&["Type"], "Resolve Missing Fonts…", None, "type.resolveMissingFonts"),
     (&["Type"], "---", None, "---"),
     (&["Type"], "Paste Lorem Ipsum", None, "type.pasteLoremIpsum"),
+    (&["Type"], "Meme Caption…", None, "type.memeCaption"),
     (&["Type"], "---", None, "---"),
     (&["Type"], "Load Default Type Styles", None, "type.loadDefaultTypeStyles"),
     (&["Type"], "Save Default Type Styles", None, "type.saveDefaultTypeStyles"),

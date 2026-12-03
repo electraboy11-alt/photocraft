@@ -35,7 +35,7 @@ fn f32p(p: &Value, k: &str) -> Option<f32> {
     p.get(k).and_then(Value::as_f64).map(|v| v as f32).filter(|v| v.is_finite())
 }
 
-fn color(v: &Value) -> Option<Color> {
+pub(crate) fn parse_color(v: &Value) -> Option<Color> {
     match v {
         Value::Array(a) if a.len() >= 3 => {
             let c: Vec<f32> = a.iter().map(|x| x.as_f64().unwrap_or(0.0) as f32).collect();
@@ -328,7 +328,7 @@ fn apply_char_values(s: &mut CharStyle, p: &Value) -> bool {
         s.size_pt = v.max(0.01);
         hit(true);
     }
-    if let Some(c) = p.get("color").and_then(color) {
+    if let Some(c) = p.get("color").and_then(parse_color) {
         s.color = c;
         hit(true);
     }

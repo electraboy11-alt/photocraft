@@ -536,6 +536,7 @@ type.updateAllTextLayers
 type.replaceAllMissingFonts
 type.resolveMissingFonts
 type.pasteLoremIpsum
+type.memeCaption
 type.saveDefaultTypeStyles
 type.loadDefaultTypeStyles
 type.openType.stylisticSets.set1
