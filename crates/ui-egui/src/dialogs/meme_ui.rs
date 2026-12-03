@@ -24,8 +24,8 @@ pub fn open(app: &mut PhotocraftApp) -> Option<DialogId> {
     app.session.active()?;
     Some(params::open_param(app, COMMAND, DialogFields::new(), Value::Null, |fields: &mut DialogFields| {
         let rows = vec![
-            Param::new("top", tl!("Top text:"), ParamKind::text(String::new()).multiline(2)),
-            Param::new("bottom", tl!("Bottom text:"), ParamKind::text(String::new()).multiline(2)),
+            Param::new("top", tl!("Top text:"), ParamKind::text(String::new())).multiline(2),
+            Param::new("bottom", tl!("Bottom text:"), ParamKind::text(String::new())).multiline(2),
             Param::new("font", tl!("Font:"), ParamKind::text(photocraft_text::fonts::DEFAULT_FAMILY)),
             Param::new("color", tl!("Text color:"), ParamKind::color(Some([1.0, 1.0, 1.0]))),
             Param::new("strokeColor", tl!("Outline color:"), ParamKind::color(Some([0.0, 0.0, 0.0]))),
